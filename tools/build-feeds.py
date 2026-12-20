@@ -16,9 +16,9 @@ FEEDS = [
     {"dir": "en/blog", "lang": "en", "path": "/en/blog/", "title": "Andreas Willemse's blog",
      "desc": "Articles on AI in product development, digital strategy and product management."},
     {"dir": "persoonlijk", "lang": "nl", "path": "/persoonlijk/", "title": "Persoonlijk van Andreas Willemse",
-     "desc": "Muziek, boeken, films en wat me verder bezighoudt als de laptop dicht is."},
+     "desc": "Muziek, boeken, films en wat me verder bezighoudt buiten werk."},
     {"dir": "en/personal", "lang": "en", "path": "/en/personal/", "title": "Personal, by Andreas Willemse",
-     "desc": "Music, books, films and whatever else keeps me busy once the laptop is closed."},
+     "desc": "Music, books, films and whatever else keeps me busy outside of work."},
 ]
 
 def meta(src, pattern):
