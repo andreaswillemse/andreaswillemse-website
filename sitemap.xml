@@ -6,14 +6,14 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://andreaswillemse.nl/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://andreaswillemse.nl/en/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://andreaswillemse.nl/" />
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://andreaswillemse.nl/en/</loc>
     <xhtml:link rel="alternate" hreflang="nl" href="https://andreaswillemse.nl/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://andreaswillemse.nl/en/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://andreaswillemse.nl/" />
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://andreaswillemse.nl/blog/</loc>
@@ -34,14 +34,14 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://andreaswillemse.nl/persoonlijk/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://andreaswillemse.nl/en/personal/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://andreaswillemse.nl/persoonlijk/" />
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://andreaswillemse.nl/en/personal/</loc>
     <xhtml:link rel="alternate" hreflang="nl" href="https://andreaswillemse.nl/persoonlijk/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://andreaswillemse.nl/en/personal/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://andreaswillemse.nl/persoonlijk/" />
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://andreaswillemse.nl/blog/digitale-soevereiniteit</loc>
@@ -126,5 +126,19 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://andreaswillemse.nl/en/blog/ai-product-management" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://andreaswillemse.nl/blog/ai-product-management" />
     <lastmod>2026-02-17</lastmod>
+  </url>
+  <url>
+    <loc>https://andreaswillemse.nl/persoonlijk/muziekjaar-2026</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://andreaswillemse.nl/persoonlijk/muziekjaar-2026" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://andreaswillemse.nl/en/personal/muziekjaar-2026" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://andreaswillemse.nl/persoonlijk/muziekjaar-2026" />
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://andreaswillemse.nl/en/personal/muziekjaar-2026</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://andreaswillemse.nl/persoonlijk/muziekjaar-2026" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://andreaswillemse.nl/en/personal/muziekjaar-2026" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://andreaswillemse.nl/persoonlijk/muziekjaar-2026" />
+    <lastmod>2026-12-20</lastmod>
   </url>
 </urlset>
