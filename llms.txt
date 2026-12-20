@@ -49,5 +49,7 @@ Availability: Busy on a project. Get in touch for later.
 
 - [Homepage (English)](https://andreaswillemse.nl/en/)
 - [Homepage (Nederlands)](https://andreaswillemse.nl/)
+- [Personal (English)](https://andreaswillemse.nl/en/personal/): music, books, films and other things outside of work
+- [Persoonlijk (Nederlands)](https://andreaswillemse.nl/persoonlijk/): muziek, boeken, films en andere dingen buiten het werk
 - [RSS feed (English)](https://andreaswillemse.nl/en/blog/feed.xml)
 - [RSS-feed (Nederlands)](https://andreaswillemse.nl/blog/feed.xml)

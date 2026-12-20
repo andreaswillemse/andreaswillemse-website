@@ -30,6 +30,20 @@
     <lastmod>2026-11-11</lastmod>
   </url>
   <url>
+    <loc>https://andreaswillemse.nl/persoonlijk/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://andreaswillemse.nl/persoonlijk/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://andreaswillemse.nl/en/personal/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://andreaswillemse.nl/persoonlijk/" />
+    <lastmod>2026-11-11</lastmod>
+  </url>
+  <url>
+    <loc>https://andreaswillemse.nl/en/personal/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://andreaswillemse.nl/persoonlijk/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://andreaswillemse.nl/en/personal/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://andreaswillemse.nl/persoonlijk/" />
+    <lastmod>2026-11-11</lastmod>
+  </url>
+  <url>
     <loc>https://andreaswillemse.nl/blog/digitale-soevereiniteit</loc>
     <xhtml:link rel="alternate" hreflang="nl" href="https://andreaswillemse.nl/blog/digitale-soevereiniteit" />
     <xhtml:link rel="alternate" hreflang="en" href="https://andreaswillemse.nl/en/blog/digitale-soevereiniteit" />

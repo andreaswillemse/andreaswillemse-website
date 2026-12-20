@@ -15,7 +15,16 @@ import glob, html, json, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://andreaswillemse.nl"
-LANGS = {"nl": {"home": "/", "blog": "/blog/"}, "en": {"home": "/en/", "blog": "/en/blog/"}}
+LANGS = {"nl": {"home": "/"}, "en": {"home": "/en/"}}
+# Secties met posts: map op schijf en pad op de site, per taal.
+SECTIONS = {
+    "blog": {"nl": "blog", "en": "en/blog"},
+    "personal": {"nl": "persoonlijk", "en": "en/personal"},
+}
+
+
+def section_path(section, lang):
+    return f"/{SECTIONS[section][lang]}/"
 
 
 def read(rel):
@@ -38,8 +47,8 @@ def json_ld(src):
     return data.get("@graph", [data])
 
 
-def posts(lang):
-    folder = "blog" if lang == "nl" else "en/blog"
+def posts(lang, section="blog"):
+    folder = SECTIONS[section][lang]
     found = {}
     for path in glob.glob(os.path.join(ROOT, folder, "*.html")):
         slug = os.path.basename(path)[:-5]
@@ -55,7 +64,7 @@ def posts(lang):
         desc = re.search(r'<meta name="description" content="([^"]*)"', src)
         found[slug] = {
             "slug": slug,
-            "url": f"{SITE}{LANGS[lang]['blog']}{slug}",
+            "url": f"{SITE}{section_path(section, lang)}{slug}",
             "title": title,
             "desc": html.unescape(desc.group(1)) if desc else "",
             "published": published.group(1),
@@ -88,17 +97,19 @@ def build_sitemap(all_posts):
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"',
            '        xmlns:xhtml="http://www.w3.org/1999/xhtml">']
     home_alts = [(l, SITE + LANGS[l]["home"]) for l in LANGS]
-    blog_alts = [(l, SITE + LANGS[l]["blog"]) for l in LANGS]
     for lang in LANGS:
         out += url(SITE + LANGS[lang]["home"], home, home_alts)
-    for lang in LANGS:
-        blog_date = max((p["modified"] for p in all_posts[lang]), default=home)
-        out += url(SITE + LANGS[lang]["blog"], blog_date, blog_alts)
-    by_slug = {lang: {p["slug"]: p for p in all_posts[lang]} for lang in LANGS}
-    for lang in LANGS:
-        for p in all_posts[lang]:
-            alts = [(l, by_slug[l][p["slug"]]["url"]) for l in LANGS if p["slug"] in by_slug[l]]
-            out += url(p["url"], p["modified"], alts if len(alts) > 1 else [])
+    for section in SECTIONS:
+        alts = [(l, SITE + section_path(section, l)) for l in LANGS]
+        for lang in LANGS:
+            date = max((p["modified"] for p in all_posts[(section, lang)]), default=home)
+            out += url(SITE + section_path(section, lang), date, alts)
+    for section in SECTIONS:
+        by_slug = {lang: {p["slug"]: p for p in all_posts[(section, lang)]} for lang in LANGS}
+        for lang in LANGS:
+            for p in all_posts[(section, lang)]:
+                alts = [(l, by_slug[l][p["slug"]]["url"]) for l in LANGS if p["slug"] in by_slug[l]]
+                out += url(p["url"], p["modified"], alts if len(alts) > 1 else [])
     out += ["</urlset>", ""]
     with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as fh:
         fh.write("\n".join(out))
@@ -156,9 +167,14 @@ def build_llms(all_posts):
         out += [f"- {name}: {desc}" for name, desc in f["skills"]]
         out.append("")
     out += ["## Articles (English)", ""]
-    out += [f"- [{p['title']}]({p['url']}): {p['desc']}" for p in all_posts["en"]]
+    out += [f"- [{p['title']}]({p['url']}): {p['desc']}" for p in all_posts[("blog", "en")]]
     out += ["", "## Artikelen (Nederlands)", ""]
-    out += [f"- [{p['title']}]({p['url']}): {p['desc']}" for p in all_posts["nl"]]
+    out += [f"- [{p['title']}]({p['url']}): {p['desc']}" for p in all_posts[("blog", "nl")]]
+    if all_posts[("personal", "en")] or all_posts[("personal", "nl")]:
+        out += ["", "## Personal (English)", ""]
+        out += [f"- [{p['title']}]({p['url']}): {p['desc']}" for p in all_posts[("personal", "en")]]
+        out += ["", "## Persoonlijk (Nederlands)", ""]
+        out += [f"- [{p['title']}]({p['url']}): {p['desc']}" for p in all_posts[("personal", "nl")]]
     out += [
         "",
         "## Contact",
@@ -169,13 +185,15 @@ def build_llms(all_posts):
         "",
         f"- [Homepage (English)]({SITE}/en/)",
         f"- [Homepage (Nederlands)]({SITE}/)",
+        f"- [Personal (English)]({SITE}/en/personal/): music, books, films and other things outside of work",
+        f"- [Persoonlijk (Nederlands)]({SITE}/persoonlijk/): muziek, boeken, films en andere dingen buiten het werk",
         f"- [RSS feed (English)]({SITE}/en/blog/feed.xml)",
         f"- [RSS-feed (Nederlands)]({SITE}/blog/feed.xml)",
         "",
     ]
     with open(os.path.join(ROOT, "llms.txt"), "w", encoding="utf-8") as fh:
         fh.write("\n".join(out))
-    print(f"llms.txt: {len(all_posts['en']) + len(all_posts['nl'])} articles")
+    print(f"llms.txt: {sum(len(ps) for ps in all_posts.values())} articles")
 
 
 def noindex_previews():
@@ -191,7 +209,7 @@ def noindex_previews():
 
 
 if __name__ == "__main__":
-    all_posts = {lang: posts(lang) for lang in LANGS}
+    all_posts = {(section, lang): posts(lang, section) for section in SECTIONS for lang in LANGS}
     build_sitemap(all_posts)
     build_llms(all_posts)
     noindex_previews()

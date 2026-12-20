@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Primary Meta Tags -->
+    <title>Persoonlijk | Andreas Willemse</title>
+    <meta name="title" content="Persoonlijk | Andreas Willemse">
+    <meta name="description" content="Muziek, boeken, films en wat Andreas Willemse verder bezighoudt als de laptop dicht is. Minder over werk, meer over mij.">
+    <meta name="keywords" content="persoonlijk, muziek, boeken, films, jaarlijstje, Andreas Willemse">
+    <meta name="author" content="Andreas Willemse">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://andreaswillemse.nl/persoonlijk/">
+    <link rel="alternate" hreflang="nl" href="https://andreaswillemse.nl/persoonlijk/">
+    <link rel="alternate" hreflang="en" href="https://andreaswillemse.nl/en/personal/">
+    <link rel="alternate" hreflang="x-default" href="https://andreaswillemse.nl/persoonlijk/">
+    <link rel="alternate" type="application/rss+xml" title="Persoonlijk van Andreas Willemse" href="https://andreaswillemse.nl/persoonlijk/feed.xml">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://andreaswillemse.nl/persoonlijk/">
+    <meta property="og:title" content="Persoonlijk | Andreas Willemse">
+    <meta property="og:description" content="Muziek, boeken, films en wat Andreas Willemse verder bezighoudt als de laptop dicht is. Minder over werk, meer over mij.">
+    <meta property="og:image" content="https://andreaswillemse.nl/og-home.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:locale" content="nl_NL">
+    <meta property="og:site_name" content="Andreas Willemse">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://andreaswillemse.nl/persoonlijk/">
+    <meta name="twitter:title" content="Persoonlijk | Andreas Willemse">
+    <meta name="twitter:description" content="Muziek, boeken, films en wat Andreas Willemse verder bezighoudt als de laptop dicht is. Minder over werk, meer over mij.">
+    <meta name="twitter:image" content="https://andreaswillemse.nl/og-home.jpg">
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "CollectionPage",
+                "@id": "https://andreaswillemse.nl/persoonlijk/#collectionpage",
+                "name": "Persoonlijk - Andreas Willemse",
+                "description": "Muziek, boeken, films en wat me verder bezighoudt als de laptop dicht is. Minder over werk, meer over mij.",
+                "url": "https://andreaswillemse.nl/persoonlijk/",
+                "isPartOf": {
+                    "@id": "https://andreaswillemse.nl/#website"
+                },
+                "author": {
+                    "@type": "Person",
+                    "@id": "https://andreaswillemse.nl/#person",
+                    "name": "Andreas Willemse",
+                    "url": "https://andreaswillemse.nl/"
+                },
+                "breadcrumb": {
+                    "@id": "https://andreaswillemse.nl/persoonlijk/#breadcrumb"
+                },
+                "inLanguage": "nl"
+            },
+            {
+                "@type": "BreadcrumbList",
+                "@id": "https://andreaswillemse.nl/persoonlijk/#breadcrumb",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "Home",
+                        "item": "https://andreaswillemse.nl/"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": "Persoonlijk",
+                        "item": "https://andreaswillemse.nl/persoonlijk/"
+                    }
+                ]
+            }
+        ]
+    }
+    </script>
+
+    <!-- Favicon -->
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <meta name="theme-color" content="#1a3a2e">
+
+    <!-- Fonts -->
+    <link rel="preload" href="/fonts/crimson-pro-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/fonts/fonts.css">
+    <script>
+        (function() {
+            try {
+                var saved = localStorage.getItem('theme');
+                var prefers = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+                document.documentElement.setAttribute('data-theme', saved || (prefers ? 'dark' : 'light'));
+            } catch (e) {}
+        })();
+    </script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --black: #0a0a0a;
+            --steel: #2d2d2d;
+            --steel-light: #404040;
+            --white: #fafafa;
+            --off-white: #e8e8e8;
+            --forest: #1a3a2e;
+            --forest-light: #2d5a45;
+            --spacing: 2rem;
+            --max-width: 1200px;
+            --surface-tinted: #c8d5cc;
+        }
+
+        body {
+            font-family: 'Crimson Pro', serif;
+            background: var(--white);
+            color: var(--black);
+            line-height: 1.7;
+            font-size: 18px;
+            overflow-x: hidden;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background:
+                radial-gradient(circle at 20% 30%, rgba(26, 58, 46, 0.03) 0%, transparent 50%),
+                radial-gradient(circle at 80% 70%, rgba(45, 45, 45, 0.02) 0%, transparent 50%);
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(250, 250, 250, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--off-white);
+            z-index: 1000;
+            padding: 1.5rem var(--spacing);
+        }
+
+        nav .container {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav .logo {
+            font-family: 'Space Mono', monospace;
+            font-weight: 700;
+            font-size: 1.2rem;
+            letter-spacing: -0.02em;
+            color: var(--black);
+            text-decoration: none;
+        }
+
+        .nav-right {
+            display: flex;
+            align-items: center;
+            gap: 2.5rem;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 2.5rem;
+        }
+
+        nav a {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.85rem;
+            color: var(--steel);
+            text-decoration: none;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            transition: color 0.3s ease;
+            position: relative;
+        }
+
+        nav a:hover {
+            color: var(--forest);
+        }
+
+        nav a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 1px;
+            background: var(--forest);
+            transition: width 0.3s ease;
+        }
+
+        nav a:hover::after {
+            width: 100%;
+        }
+
+        .lang-switch {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.85rem;
+            color: var(--steel);
+            text-decoration: none;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            padding: 0.3rem 0.6rem;
+            border: 1px solid var(--off-white);
+            transition: all 0.3s ease;
+        }
+
+        .lang-switch:hover {
+            border-color: var(--forest);
+            color: var(--forest);
+        }
+
+        .lang-switch::after {
+            display: none;
+        }
+
+        /* Theme toggle */
+        .theme-toggle {
+            background: none;
+            border: 1px solid var(--off-white);
+            color: var(--steel);
+            cursor: pointer;
+            padding: 0;
+            width: 34px;
+            height: 30px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            transition: color 0.3s ease, border-color 0.3s ease;
+        }
+
+        .theme-toggle:hover {
+            color: var(--forest);
+            border-color: var(--forest);
+        }
+
+        .theme-toggle svg {
+            width: 16px;
+            height: 16px;
+            display: block;
+        }
+
+        .theme-toggle .theme-icon-moon { display: none; }
+        [data-theme="dark"] .theme-toggle .theme-icon-sun { display: none; }
+        [data-theme="dark"] .theme-toggle .theme-icon-moon { display: block; }
+
+        /* Hamburger menu toggle */
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            width: 24px;
+            height: 18px;
+            position: relative;
+            padding: 0;
+        }
+
+        .menu-toggle span,
+        .menu-toggle span::before,
+        .menu-toggle span::after {
+            display: block;
+            width: 24px;
+            height: 2px;
+            background: var(--black);
+            position: absolute;
+            transition: all 0.3s ease;
+        }
+
+        .menu-toggle span { top: 8px; }
+        .menu-toggle span::before,
+        .menu-toggle span::after { content: ''; }
+        .menu-toggle span::before { top: -7px; }
+        .menu-toggle span::after { top: 7px; }
+
+        nav.menu-open .menu-toggle span { background: transparent; }
+        nav.menu-open .menu-toggle span::before { top: 0; transform: rotate(45deg); }
+        nav.menu-open .menu-toggle span::after { top: 0; transform: rotate(-45deg); }
+
+        /* Page Header */
+        .page-header {
+            padding: calc(80px + 4rem) var(--spacing) 3rem;
+            max-width: var(--max-width);
+            margin: 0 auto;
+        }
+
+        .back-link {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.75rem;
+            color: var(--forest);
+            text-decoration: none;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 2.5rem;
+            transition: color 0.3s ease;
+        }
+
+        .back-link:hover {
+            color: var(--black);
+        }
+
+        .back-link svg {
+            width: 16px;
+            height: 16px;
+            transition: transform 0.3s ease;
+        }
+
+        .back-link:hover svg {
+            transform: translateX(-3px);
+        }
+
+        .page-header h1 {
+            font-family: 'Space Mono', monospace;
+            font-size: clamp(2rem, 5vw, 3.2rem);
+            font-weight: 700;
+            line-height: 1.15;
+            letter-spacing: -0.03em;
+            margin-bottom: 1rem;
+        }
+
+        .page-header-intro {
+            font-size: 1.15rem;
+            color: var(--steel);
+            font-weight: 300;
+            max-width: 650px;
+        }
+
+        /* Blog List */
+        .blog-list {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 var(--spacing) 5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .blog-card {
+            background: var(--white);
+            padding: 2rem;
+            border-left: 4px solid var(--forest);
+            text-decoration: none;
+            color: inherit;
+            display: block;
+            transition: all 0.3s ease;
+        }
+
+        .blog-card:hover {
+            transform: translateX(5px);
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        .blog-card {
+            display: grid;
+            grid-template-columns: 300px 1fr;
+            gap: 2rem;
+            align-items: center;
+            padding: 1.25rem 2rem 1.25rem 1.25rem;
+        }
+
+        .blog-card--no-image {
+            display: block;
+            padding: 2rem;
+        }
+
+        .blog-card-image {
+            aspect-ratio: 3 / 2;
+            overflow: hidden;
+            background: var(--off-white);
+        }
+
+        .blog-card-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+
+        .blog-card:hover .blog-card-image img {
+            transform: scale(1.04);
+        }
+
+        .blog-card-label {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.7rem;
+            color: var(--forest);
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: 0.75rem;
+        }
+
+        .blog-card-title {
+            font-family: 'Space Mono', monospace;
+            font-size: 1.25rem;
+            font-weight: 700;
+            line-height: 1.3;
+            margin-bottom: 0.75rem;
+            letter-spacing: -0.02em;
+        }
+
+        .blog-card-excerpt {
+            font-size: 0.95rem;
+            color: var(--steel-light);
+            line-height: 1.6;
+            margin-bottom: 1.25rem;
+        }
+
+        .blog-card-meta {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.7rem;
+            color: var(--steel);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            display: flex;
+            gap: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .blog-card-link {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.8rem;
+            color: var(--forest);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            transition: color 0.3s ease;
+        }
+
+        .blog-card:hover .blog-card-link {
+            color: var(--black);
+        }
+
+        .blog-card-title { hyphens: manual; overflow-wrap: break-word; }
+
+        .blog-card-meta { margin-bottom: 0; }
+
+        .blog-card-footer {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem 1rem;
+            margin-top: 1.25rem;
+            padding-top: 1rem;
+            border-top: 1px solid var(--off-white);
+        }
+
+        .blog-card-footer .blog-card-label {
+            margin-bottom: 0;
+            padding: 0.2rem 0.55rem;
+            background: var(--forest);
+            color: var(--white);
+            letter-spacing: 0.08em;
+            white-space: nowrap;
+        }
+
+        .blog-card-footer .blog-card-link { white-space: nowrap; }
+
+        /* Footer */
+        footer {
+            background: var(--black);
+            color: var(--white);
+            padding: 3rem var(--spacing);
+            text-align: center;
+        }
+
+        footer p {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.85rem;
+            opacity: 0.7;
+        }
+
+        /* Focus & Active States */
+        a:focus-visible,
+        button:focus-visible,
+        .btn:focus-visible,
+        .lang-switch:focus-visible,
+        .menu-toggle:focus-visible,
+        .back-link:focus-visible,
+        .blog-card:focus-visible {
+            outline: 2px solid var(--forest);
+            outline-offset: 2px;
+        }
+
+        .btn:active {
+            transform: scale(0.97);
+        }
+
+        /* Dark Mode */
+        [data-theme="dark"] {
+            --black: #e8e8ec;
+            --steel: #c8c8cc;
+            --steel-light: #a0a0a8;
+            --white: #111318;
+            --off-white: #2a2a30;
+            --forest: #5b9a7a;
+            --forest-light: #7ab89a;
+            --surface-tinted: #1a2420;
+        }
+
+        [data-theme="dark"] nav {
+            background: rgba(17, 19, 24, 0.95);
+        }
+
+        [data-theme="dark"] nav ul {
+            background: rgba(17, 19, 24, 0.98);
+        }
+
+        [data-theme="dark"] .blog-card {
+            background: #1a1b20;
+            border-color: var(--off-white);
+        }
+
+        [data-theme="dark"] footer {
+            background: #0a0a0f;
+            color: var(--black);
+        }
+
+        /* Reduced Motion */
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+                scroll-behavior: auto !important;
+            }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .menu-toggle { display: block; }
+
+            nav ul {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: rgba(250, 250, 250, 0.98);
+                backdrop-filter: blur(10px);
+                flex-direction: column;
+                gap: 0;
+                padding: 1rem 0;
+                border-bottom: 1px solid var(--off-white);
+            }
+
+            [data-theme="dark"] nav ul {
+                background: rgba(17, 19, 24, 0.98);
+            }
+
+            nav.menu-open ul { display: flex; }
+
+            nav ul li a {
+                display: block;
+                padding: 0.75rem var(--spacing);
+                font-size: 0.8rem;
+            }
+
+            .page-header {
+                padding: calc(80px + 2rem) 1.25rem 2rem;
+            }
+
+            .blog-list {
+                padding: 0 1.25rem 3rem;
+            }
+
+            .blog-card {
+                grid-template-columns: 1fr;
+                gap: 1.25rem;
+                padding: 1.25rem;
+            }
+
+            .blog-card--no-image {
+                padding: 1.5rem 1.25rem;
+            }
+
+            .blog-card-title {
+                font-size: 1.1rem;
+            }
+        }
+
+        /* Fade-in animation */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInUp 0.8s ease forwards;
+        }
+
+        .fade-in-delay-1 { animation-delay: 0.1s; }
+        .fade-in-delay-2 { animation-delay: 0.2s; }
+        .fade-in-delay-3 { animation-delay: 0.3s; }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Nog geen artikelen */
+        .blog-card--soon {
+            border-left-style: dashed;
+            cursor: default;
+        }
+
+        .blog-card--soon:hover {
+            transform: none;
+            box-shadow: none;
+        }
+
+        .blog-card-footer .blog-card-label--soon {
+            background: transparent;
+            color: var(--forest);
+            border: 1px solid var(--forest);
+        }
+
+        /* Actieve menulink */
+        nav a[aria-current="page"] {
+            color: var(--forest);
+        }
+
+        nav a[aria-current="page"]::after {
+            width: 100%;
+        }
+        /* Menu met vijf links: minder ruimte op middelgrote schermen */
+        nav ul li a { white-space: nowrap; }
+
+        @media (min-width: 769px) and (max-width: 1024px) {
+            nav ul { gap: 1.5rem; }
+            .nav-right { gap: 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav aria-label="Hoofdnavigatie">
+        <div class="container">
+            <a href="/" class="logo" aria-label="Andreas Willemse - Home">AW</a>
+            <div class="nav-right">
+                <ul>
+                    <li><a href="/#experience">Track record</a></li>
+                    <li><a href="/#skills">Expertise</a></li>
+                    <li><a href="/blog/">Gedachten</a></li>
+                    <li><a href="/persoonlijk/" aria-current="page">Persoonlijk</a></li>
+                    <li><a href="/#contact">Contact</a></li>
+                </ul>
+                <a href="/en/blog/" class="lang-switch" aria-label="Switch to English">EN</a>
+                <button class="theme-toggle" type="button" aria-label="Wissel tussen licht en donker thema" title="Wissel thema">
+                    <svg class="theme-icon theme-icon-sun" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="4"/>
+                        <path d="M12 2v2"/><path d="M12 20v2"/>
+                        <path d="M4.93 4.93l1.41 1.41"/><path d="M17.66 17.66l1.41 1.41"/>
+                        <path d="M2 12h2"/><path d="M20 12h2"/>
+                        <path d="M4.93 19.07l1.41-1.41"/><path d="M17.66 6.34l1.41-1.41"/>
+                    </svg>
+                    <svg class="theme-icon theme-icon-moon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                    </svg>
+                </button>
+                <button class="menu-toggle" aria-label="Menu" aria-expanded="false"><span></span></button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <header class="page-header">
+            <a href="/" class="back-link fade-in">
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="19" y1="12" x2="5" y2="12"></line>
+                    <polyline points="12 19 5 12 12 5"></polyline>
+                </svg>
+                Home
+            </a>
+            <h1 class="fade-in fade-in-delay-1">Buiten het werk</h1>
+            <p class="page-header-intro fade-in fade-in-delay-2">
+                Muziek, boeken, films en wat me verder bezighoudt als de laptop dicht is. Minder over werk, meer over mij.
+            </p>
+        </header>
+
+        <div class="blog-list" aria-label="Persoonlijke artikelen">
+            <!-- Nieuwe artikelen hier bovenaan zetten, met dezelfde opmaak als de kaarten in /blog/index.html. Haal de kaart 'binnenkort' weg zodra het eerste artikel online staat. -->
+            <div class="blog-card blog-card--no-image blog-card--soon fade-in fade-in-delay-1">
+                <div class="blog-card-body">
+                    <h2 class="blog-card-title">Mijn top 20 van 2026</h2>
+                    <p class="blog-card-excerpt">
+                        Twintig platen, boeken en andere dingen die dit jaar zijn blijven hangen.
+                    </p>
+                    <div class="blog-card-footer">
+                        <span class="blog-card-label blog-card-label--soon">Binnenkort</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer role="contentinfo">
+        <div class="container">
+            <p>&copy; <span id="year"></span> Andreas Willemse - Product Owner & Manager, Amsterdam</p>
+            <p>Handelsnaam Witpapier.nl · KVK 50542737</p>
+            <p><a class="rss-link" href="/persoonlijk/feed.xml" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Volg via RSS</a></p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        const menuToggle = document.querySelector('.menu-toggle');
+        const navEl = document.querySelector('nav');
+        if (menuToggle && navEl) {
+            menuToggle.addEventListener('click', () => {
+                const open = navEl.classList.toggle('menu-open');
+                menuToggle.setAttribute('aria-expanded', open);
+            });
+            document.querySelectorAll('nav ul a').forEach(link => {
+                link.addEventListener('click', () => {
+                    navEl.classList.remove('menu-open');
+                    menuToggle.setAttribute('aria-expanded', 'false');
+                });
+            });
+        }
+
+        const themeToggle = document.querySelector('.theme-toggle');
+        if (themeToggle) {
+            const updateLabel = (t) => {
+                themeToggle.setAttribute('aria-label', t === 'dark' ? 'Schakel naar licht thema' : 'Schakel naar donker thema');
+            };
+            updateLabel(document.documentElement.getAttribute('data-theme'));
+            themeToggle.addEventListener('click', () => {
+                const current = document.documentElement.getAttribute('data-theme');
+                const next = current === 'dark' ? 'light' : 'dark';
+                document.documentElement.setAttribute('data-theme', next);
+                try { localStorage.setItem('theme', next); } catch (e) {}
+                updateLabel(next);
+            });
+        }
+    </script>
+</body>
+</html>

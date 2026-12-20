@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Genereert blog/feed.xml (NL) en en/blog/feed.xml (EN) uit de blogposts.
+"""Genereert de RSS-feeds uit de posts: blog/feed.xml en en/blog/feed.xml voor de blog,
+persoonlijk/feed.xml en en/personal/feed.xml voor de persoonlijke sectie.
 
 Draai na het toevoegen van een post: python3 tools/build-feeds.py
 """
@@ -14,6 +15,10 @@ FEEDS = [
      "desc": "Artikelen over AI in productontwikkeling, digitale strategie en product management."},
     {"dir": "en/blog", "lang": "en", "path": "/en/blog/", "title": "Andreas Willemse's blog",
      "desc": "Articles on AI in product development, digital strategy and product management."},
+    {"dir": "persoonlijk", "lang": "nl", "path": "/persoonlijk/", "title": "Persoonlijk van Andreas Willemse",
+     "desc": "Muziek, boeken, films en wat me verder bezighoudt als de laptop dicht is."},
+    {"dir": "en/personal", "lang": "en", "path": "/en/personal/", "title": "Personal, by Andreas Willemse",
+     "desc": "Music, books, films and whatever else keeps me busy once the laptop is closed."},
 ]
 
 def meta(src, pattern):

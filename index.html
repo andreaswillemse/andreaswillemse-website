@@ -1178,6 +1178,13 @@
             opacity: 1;
             transform: translateY(0);
         }
+        /* Menu met vijf links: minder ruimte op middelgrote schermen */
+        nav ul li a { white-space: nowrap; }
+
+        @media (min-width: 769px) and (max-width: 1024px) {
+            nav ul { gap: 1.5rem; }
+            .nav-right { gap: 1.5rem; }
+        }
     </style>
 </head>
 <body>
@@ -1195,6 +1202,7 @@
                     <li><a href="#experience">Track record</a></li>
                     <li><a href="#skills">Expertise</a></li>
                     <li><a href="/blog/">Gedachten</a></li>
+                    <li><a href="/persoonlijk/">Persoonlijk</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
                 <a href="/en/" class="lang-switch" aria-label="Switch to English">EN</a>

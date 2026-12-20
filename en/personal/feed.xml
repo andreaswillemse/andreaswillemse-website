@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Personal, by Andreas Willemse</title>
+<link>https://andreaswillemse.nl/en/personal/</link>
+<description>Music, books, films and whatever else keeps me busy once the laptop is closed.</description>
+<language>en</language>
+<atom:link href="https://andreaswillemse.nl/en/personal/feed.xml" rel="self" type="application/rss+xml"/>
+</channel>
+</rss>
