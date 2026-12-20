@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Personal, by Andreas Willemse</title>
+<link>https://andreaswillemse.nl/en/personal/</link>
+<description>Music, books, films and whatever else keeps me busy outside of work.</description>
+<language>en</language>
+<atom:link href="https://andreaswillemse.nl/en/personal/feed.xml" rel="self" type="application/rss+xml"/>
+<lastBuildDate>Sun, 20 Dec 2026 12:00:00 +0000</lastBuildDate>
+<item>
+<title>My year in music: 2026</title>
+<link>https://andreaswillemse.nl/en/personal/muziekjaar-2026</link>
+<guid isPermaLink="true">https://andreaswillemse.nl/en/personal/muziekjaar-2026</guid>
+<pubDate>Sun, 20 Dec 2026 12:00:00 +0000</pubDate>
+<description>My favourite songs and albums of 2026, the best gigs and the books that stayed with me. From Nick Cave and Fontaines D.C. to Neurosis and IJSLAND.</description>
+</item>
+</channel>
+</rss>

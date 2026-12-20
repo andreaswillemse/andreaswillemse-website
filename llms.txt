@@ -41,6 +41,14 @@ Availability: Busy on a project. Get in touch for later.
 - [AI-prototypes bouwen als PM: een superkracht met een schaduwkant](https://andreaswillemse.nl/blog/ai-prototypes-pm): Als PM kun je nu zelf werkende software bouwen. Een echte verschuiving, maar in gereguleerde markten met een serieuze schaduwkant.
 - [AI in productontwikkeling: tien stellingen vanuit de praktijk](https://andreaswillemse.nl/blog/ai-product-management): Hoe zet je AI slim in bij productontwikkeling? Tien stellingen over AI als hulpmiddel voor product managers.
 
+## Personal (English)
+
+- [My year in music: 2026](https://andreaswillemse.nl/en/personal/muziekjaar-2026): My favourite songs and albums of 2026, the best gigs and the books that stayed with me. From Nick Cave and Fontaines D.C. to Neurosis and IJSLAND.
+
+## Persoonlijk (Nederlands)
+
+- [Mijn muziekjaar 2026](https://andreaswillemse.nl/persoonlijk/muziekjaar-2026): Mijn mooiste nummers en albums van 2026, de beste concerten en de boeken die bleven hangen. Van Nick Cave en Fontaines D.C. tot Neurosis en IJSLAND.
+
 ## Contact
 
 - [LinkedIn](https://www.linkedin.com/in/andreaswillemse): the preferred way to get in touch
@@ -49,5 +57,7 @@ Availability: Busy on a project. Get in touch for later.
 
 - [Homepage (English)](https://andreaswillemse.nl/en/)
 - [Homepage (Nederlands)](https://andreaswillemse.nl/)
+- [Personal (English)](https://andreaswillemse.nl/en/personal/): music, books, films and other things outside of work
+- [Persoonlijk (Nederlands)](https://andreaswillemse.nl/persoonlijk/): muziek, boeken, films en andere dingen buiten het werk
 - [RSS feed (English)](https://andreaswillemse.nl/en/blog/feed.xml)
 - [RSS-feed (Nederlands)](https://andreaswillemse.nl/blog/feed.xml)

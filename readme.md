@@ -45,9 +45,22 @@
 
 Neem contact op via LinkedIn: https://linkedin.com/in/andreaswillemse
 
+## Persoonlijk
+
+Naast de blog (`/blog/`, EN `/en/blog/`) is er een persoonlijke sectie: `/persoonlijk/` en `/en/personal/`. Hier komen muziek, boeken, films en andere dingen buiten het werk.
+
+Een nieuwe persoonlijke post:
+
+1. Maak `persoonlijk/<slug>.html` en `en/personal/<slug>.html`, op basis van een bestaande blogpost. Gebruik in beide talen dezelfde slug, dan worden ze aan elkaar gekoppeld in de sitemap.
+2. Zet canonical, hreflang, Open Graph-URL en de taalknop op de nieuwe adressen.
+3. Zet een kaart bovenaan in `persoonlijk/index.html` en `en/personal/index.html`, en haal de kaart 'Binnenkort' weg.
+4. Voeg twee regels toe aan `_redirects`, net als bij de blogposts.
+
+Feeds, sitemap en llms.txt pakken de post vanzelf op zodra hij een `article:published_time` meta-tag heeft.
+
 ## RSS
 
-`blog/feed.xml` en `en/blog/feed.xml` worden bij elke Netlify-deploy automatisch gegenereerd (`netlify.toml` draait `tools/build-feeds.py`). Een nieuwe post wordt opgepikt zodra de pagina een `article:published_time` meta-tag heeft. Lokaal bijwerken: `python3 tools/build-feeds.py`.
+`blog/feed.xml`, `en/blog/feed.xml`, `persoonlijk/feed.xml` en `en/personal/feed.xml` worden bij elke Netlify-deploy automatisch gegenereerd (`netlify.toml` draait `tools/build-feeds.py`). Een nieuwe post wordt opgepikt zodra de pagina een `article:published_time` meta-tag heeft. Lokaal bijwerken: `python3 tools/build-feeds.py`.
 
 ## Sitemap en llms.txt
 

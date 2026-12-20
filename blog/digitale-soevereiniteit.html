@@ -848,6 +848,13 @@
                 padding: 0 1.25rem;
             }
         }
+        /* Menu met vijf links: minder ruimte op middelgrote schermen */
+        nav ul li a { white-space: nowrap; }
+
+        @media (min-width: 769px) and (max-width: 1024px) {
+            nav ul { gap: 1.5rem; }
+            .nav-right { gap: 1.5rem; }
+        }
     </style>
 </head>
 <body>
@@ -863,6 +870,7 @@
                     <li><a href="/#experience">Ervaring</a></li>
                     <li><a href="/#skills">Vaardigheden</a></li>
                     <li><a href="/#blog">Blog</a></li>
+                    <li><a href="/persoonlijk/">Persoonlijk</a></li>
                     <li><a href="/#contact">Contact</a></li>
                 </ul>
                 <a href="/en/blog/digitale-soevereiniteit" class="lang-switch" aria-label="Switch to English">EN</a>

@@ -709,6 +709,13 @@
             color: inherit;
             padding: 0 0.1em;
         }
+        /* Menu met vijf links: minder ruimte op middelgrote schermen */
+        nav ul li a { white-space: nowrap; }
+
+        @media (min-width: 769px) and (max-width: 1024px) {
+            nav ul { gap: 1.5rem; }
+            .nav-right { gap: 1.5rem; }
+        }
     </style>
 </head>
 <body>
@@ -724,6 +731,7 @@
                     <li><a href="/en/#experience">Experience</a></li>
                     <li><a href="/en/#skills">Skills</a></li>
                     <li><a href="/en/#blog">Blog</a></li>
+                    <li><a href="/en/personal/">Personal</a></li>
                     <li><a href="/en/#contact">Contact</a></li>
                 </ul>
                 <a href="/blog/angine-de-poitrine" class="lang-switch" aria-label="Schakel naar Nederlands">NL</a>
