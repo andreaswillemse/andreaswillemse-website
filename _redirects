@@ -19,6 +19,8 @@
 /en/personal  /en/personal/index.html  200
 /persoonlijk/muziekjaar-2026  /persoonlijk/muziekjaar-2026.html  200
 /en/personal/muziekjaar-2026  /en/personal/muziekjaar-2026.html  200
+/persoonlijk/feed.xml  /blog/feed.xml  301
+/en/personal/feed.xml  /en/blog/feed.xml  301
 
 /tools/blueprint/*  /  301
 /tools/blueprint  /  301

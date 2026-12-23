@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Genereert de RSS-feeds uit de posts: blog/feed.xml en en/blog/feed.xml voor de blog,
-persoonlijk/feed.xml en en/personal/feed.xml voor de persoonlijke sectie.
+"""Genereert één RSS-feed per taal uit alle posts, blog en persoonlijk samen:
+blog/feed.xml (Nederlands) en en/blog/feed.xml (Engels).
 
 Draai na het toevoegen van een post: python3 tools/build-feeds.py
 """
@@ -11,14 +11,12 @@ from email.utils import format_datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://andreaswillemse.nl"
 FEEDS = [
-    {"dir": "blog", "lang": "nl", "path": "/blog/", "title": "Blog van Andreas Willemse",
-     "desc": "Artikelen over AI in productontwikkeling, digitale strategie en product management."},
-    {"dir": "en/blog", "lang": "en", "path": "/en/blog/", "title": "Andreas Willemse's blog",
-     "desc": "Articles on AI in product development, digital strategy and product management."},
-    {"dir": "persoonlijk", "lang": "nl", "path": "/persoonlijk/", "title": "Persoonlijk van Andreas Willemse",
-     "desc": "Muziek, boeken, films en wat me verder bezighoudt buiten werk."},
-    {"dir": "en/personal", "lang": "en", "path": "/en/personal/", "title": "Personal, by Andreas Willemse",
-     "desc": "Music, books, films and whatever else keeps me busy outside of work."},
+    {"dir": "blog", "sources": ["blog", "persoonlijk"], "lang": "nl", "path": "/blog/",
+     "title": "Blog van Andreas Willemse",
+     "desc": "Artikelen over AI, digitale strategie en product management, en over muziek, boeken en films."},
+    {"dir": "en/blog", "sources": ["en/blog", "en/personal"], "lang": "en", "path": "/en/blog/",
+     "title": "Andreas Willemse's blog",
+     "desc": "Articles on AI, digital strategy and product management, and on music, books and films."},
 ]
 
 def meta(src, pattern):
@@ -27,7 +25,7 @@ def meta(src, pattern):
 
 for f in FEEDS:
     items = []
-    for p in glob.glob(os.path.join(ROOT, f["dir"], "*.html")):
+    for p in [p for d in f["sources"] for p in glob.glob(os.path.join(ROOT, d, "*.html"))]:
         slug = os.path.basename(p)[:-5]
         if slug == "index":
             continue
@@ -37,7 +35,8 @@ for f in FEEDS:
             continue
         title = re.sub(r"\s*\|\s*Andreas Willemse$", "", meta(src, r"<title>(.*?)</title>"))
         desc = meta(src, r'property="og:description" content="([^"]*)"')
-        items.append((date, slug, title, desc))
+        url = f'{SITE}/{os.path.relpath(p, ROOT)[:-5]}'
+        items.append((date, url, title, desc))
     items.sort(reverse=True)
 
     out = ['<?xml version="1.0" encoding="UTF-8"?>',
@@ -50,8 +49,7 @@ for f in FEEDS:
     if items:
         newest = datetime.fromisoformat(items[0][0]).replace(hour=12, tzinfo=timezone.utc)
         out.append(f'<lastBuildDate>{format_datetime(newest)}</lastBuildDate>')
-    for date, slug, title, desc in items:
-        url = f'{SITE}{f["path"]}{slug}'
+    for date, url, title, desc in items:
         pub = datetime.fromisoformat(date).replace(hour=12, tzinfo=timezone.utc)
         out += ['<item>', f'<title>{html.escape(title)}</title>', f'<link>{url}</link>',
                 f'<guid isPermaLink="true">{url}</guid>',

@@ -60,7 +60,7 @@ Feeds, sitemap en llms.txt pakken de post vanzelf op zodra hij een `article:publ
 
 ## RSS
 
-`blog/feed.xml`, `en/blog/feed.xml`, `persoonlijk/feed.xml` en `en/personal/feed.xml` worden bij elke Netlify-deploy automatisch gegenereerd (`netlify.toml` draait `tools/build-feeds.py`). Een nieuwe post wordt opgepikt zodra de pagina een `article:published_time` meta-tag heeft. Lokaal bijwerken: `python3 tools/build-feeds.py`.
+Er is één feed per taal, met alle blogposts en persoonlijke posts: `blog/feed.xml` (Nederlands) en `en/blog/feed.xml` (Engels). De oude feeds van de persoonlijke sectie verwijzen daarnaar door. De feeds worden bij elke Netlify-deploy automatisch gegenereerd (`netlify.toml` draait `tools/build-feeds.py`). Een nieuwe post wordt opgepikt zodra de pagina een `article:published_time` meta-tag heeft. Lokaal bijwerken: `python3 tools/build-feeds.py`.
 
 ## Sitemap en llms.txt
 

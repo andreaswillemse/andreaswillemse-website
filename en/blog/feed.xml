@@ -3,10 +3,17 @@
 <channel>
 <title>Andreas Willemse&#x27;s blog</title>
 <link>https://andreaswillemse.nl/en/blog/</link>
-<description>Articles on AI in product development, digital strategy and product management.</description>
+<description>Articles on AI, digital strategy and product management, and on music, books and films.</description>
 <language>en</language>
 <atom:link href="https://andreaswillemse.nl/en/blog/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 11 Nov 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 12:00:00 +0000</lastBuildDate>
+<item>
+<title>My year in music: 2026</title>
+<link>https://andreaswillemse.nl/en/personal/muziekjaar-2026</link>
+<guid isPermaLink="true">https://andreaswillemse.nl/en/personal/muziekjaar-2026</guid>
+<pubDate>Sun, 20 Dec 2026 12:00:00 +0000</pubDate>
+<description>My favourite songs and albums of 2026, the best gigs and the books that stayed with me. From Nick Cave and Fontaines D.C. to Neurosis and IJSLAND.</description>
+</item>
 <item>
 <title>Who can pull your plug?</title>
 <link>https://andreaswillemse.nl/en/blog/digitale-soevereiniteit</link>
