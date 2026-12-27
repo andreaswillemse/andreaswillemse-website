@@ -72,3 +72,11 @@ Er is één feed per taal, met alle blogposts en persoonlijke posts: `blog/feed.
 - Pas je de homepage inhoudelijk aan, zet dan `dateModified` van de `ProfilePage` in de JSON-LD van `index.html` en `en/index.html` op de nieuwe datum.
 - Track record, expertise en beschikbaarheid in `llms.txt` komen uit `en/index.html`.
 - Op deploy previews en branch deploys (zoals `dev`) zet het script een `X-Robots-Tag: noindex` op alle pagina's. Productie blijft indexeerbaar.
+
+## Vuurwerk rond de jaarwisseling
+
+`vuurwerk.js` toont elk jaar van 27 december t/m 2 januari geanimeerd vuurwerk op de achtergrond, op alle pagina's behalve het cv. De datum komt van de klok van de bezoeker, dus er hoeft niets aan of uit gezet te worden. Bezoekers die minder beweging hebben ingesteld, zien geen vuurwerk. Een nieuwe pagina doet mee met deze regel vlak voor `</body>`:
+
+```html
+<script src="/vuurwerk.js" defer></script>
+```
