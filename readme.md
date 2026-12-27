@@ -80,3 +80,11 @@ Er is één feed per taal, met alle blogposts en persoonlijke posts: `blog/feed.
 ```html
 <script src="/vuurwerk.js" defer></script>
 ```
+
+## Paashaasje op eerste paasdag
+
+`paashaasje.js` laat elk jaar alleen op eerste paasdag een haasje onder in beeld langs huppen, op alle pagina's behalve het cv. Het script berekent zelf op welke datum Pasen valt en volgt de klok van de bezoeker, dus er hoeft niets aan of uit gezet te worden. Bezoekers die minder beweging hebben ingesteld, zien een haasje dat stilzit. Een nieuwe pagina doet mee met deze regel vlak voor `</body>`:
+
+```html
+<script src="/paashaasje.js" defer></script>
+```
