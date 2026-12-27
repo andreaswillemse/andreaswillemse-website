@@ -33,6 +33,7 @@
     <meta property="article:tag" content="AI">
     <meta property="article:tag" content="Sovereign AI">
     <meta property="article:tag" content="Product Owner">
+    <meta property="article:tag" content="Longread">
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
@@ -64,7 +65,7 @@
                     "url": "https://andreaswillemse.nl/"
                 },
                 "datePublished": "2026-10-06T00:00:00+02:00",
-                "dateModified": "2026-10-06T00:00:00+02:00",
+                "dateModified": "2026-12-27T00:00:00+01:00",
                 "mainEntityOfPage": {
                     "@type": "WebPage",
                     "@id": "https://andreaswillemse.nl/en/blog/er-zit-altijd-iemand-aan-de-knop",
@@ -409,6 +410,28 @@
             font-weight: 300;
             border-left: 4px solid var(--forest);
             padding-left: 1.5rem;
+        }
+
+        /* Tl;dr bij longreads */
+        .article-tldr {
+            background: var(--surface-tinted);
+            padding: 1.25rem 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .article-tldr-label {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 0.05em;
+            color: var(--forest);
+            margin-bottom: 0.4rem;
+        }
+
+        .article-tldr p:last-child {
+            font-size: 1.05rem;
+            line-height: 1.7;
+            color: var(--steel);
         }
 
         /* Article Hero Image */
@@ -816,6 +839,8 @@
             <div class="article-meta fade-in fade-in-delay-1">
                 <span>Sovereign AI</span>
                 <span class="divider"></span>
+                <span>Longread</span>
+                <span class="divider"></span>
                 <span><time datetime="2026-10-06">October 2026</time></span>
                 <span class="divider"></span>
                 <span>7 min read</span>
@@ -824,6 +849,10 @@
             <p class="article-intro fade-in fade-in-delay-3">
                 For a few months now, I've been Product Owner of a team building a <mark class="hl">sovereign AI platform</mark> for my current client. On a platform like this, organisations can build their own secure AI applications. I work alongside smart AI engineers. I've learned more about AI from them than in all the years before. These are my main lessons.
             </p>
+            <aside class="article-tldr fade-in fade-in-delay-3" aria-label="Summary">
+                <p class="article-tldr-label">tl;dr</p>
+                <p>A language model is technology: it predicts which piece of text is likely to come next. If you see AI as a person, you lose sight of the people who chose the data, the instructions and the limits. They remain responsible when it goes wrong. Sovereignty depends on more than where the servers are: the law, the operations, the model, the software and the hardware count too. Full sovereignty hardly exists. So know who you depend on, and make that choice deliberately.</p>
+            </aside>
         </header>
 
         <!-- Article Image -->

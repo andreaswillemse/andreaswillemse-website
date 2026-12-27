@@ -34,6 +34,7 @@
     <meta property="article:tag" content="Sovereignty">
     <meta property="article:tag" content="Digital sovereignty">
     <meta property="article:tag" content="Open standards">
+    <meta property="article:tag" content="Longread">
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
@@ -66,7 +67,7 @@
                     "url": "https://andreaswillemse.nl/"
                 },
                 "datePublished": "2026-11-11T00:00:00+01:00",
-                "dateModified": "2026-11-11T00:00:00+01:00",
+                "dateModified": "2026-12-27T00:00:00+01:00",
                 "mainEntityOfPage": {
                     "@type": "WebPage",
                     "@id": "https://andreaswillemse.nl/en/blog/digitale-soevereiniteit",
@@ -418,6 +419,28 @@
             font-weight: 300;
             border-left: 4px solid var(--forest);
             padding-left: 1.5rem;
+        }
+
+        /* Tl;dr bij longreads */
+        .article-tldr {
+            background: var(--surface-tinted);
+            padding: 1.25rem 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .article-tldr-label {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 0.05em;
+            color: var(--forest);
+            margin-bottom: 0.4rem;
+        }
+
+        .article-tldr p:last-child {
+            font-size: 1.05rem;
+            line-height: 1.7;
+            color: var(--steel);
         }
 
         /* Article Hero Image */
@@ -903,6 +926,8 @@
             <div class="article-meta fade-in fade-in-delay-1">
                 <span>Sovereignty</span>
                 <span class="divider"></span>
+                <span>Longread</span>
+                <span class="divider"></span>
                 <span><time datetime="2026-11-11">November 2026</time></span>
                 <span class="divider"></span>
                 <span>13 min read</span>
@@ -911,6 +936,10 @@
             <p class="article-intro fade-in fade-in-delay-3">
                 With every system you use, someone can pull the plug. Digital sovereignty means you decide who that is. Below: what it is, why it matters, why it is so hard, and what you can do tomorrow.
             </p>
+            <aside class="article-tldr fade-in fade-in-delay-3" aria-label="Summary">
+                <p class="article-tldr-label">tl;dr</p>
+                <p>You are digitally sovereign when you can walk away from a supplier without everything grinding to a halt. The International Criminal Court, a French judge and Amsterdam Trade Bank found out what happens when someone else is at the controls. Switching is hard: contracts run long, moving takes time and the expertise is scarce. So start by mapping your dependencies, arrange a way out for your most sensitive applications and rehearse it. Buy European where you can. And if all EU countries agree on the same open standards, everyone can switch suppliers.</p>
+            </aside>
         </header>
 
         <!-- Article Image -->

@@ -32,6 +32,7 @@
     <meta property="article:section" content="Product Management">
     <meta property="article:tag" content="AI">
     <meta property="article:tag" content="Product Management">
+    <meta property="article:tag" content="Longread">
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
@@ -63,7 +64,7 @@
                     "url": "https://andreaswillemse.nl/"
                 },
                 "datePublished": "2026-02-17T00:00:00+01:00",
-                "dateModified": "2026-02-17T00:00:00+01:00",
+                "dateModified": "2026-12-27T00:00:00+01:00",
                 "mainEntityOfPage": {
                     "@type": "WebPage",
                     "@id": "https://andreaswillemse.nl/blog/ai-product-management",
@@ -410,6 +411,28 @@
             padding-left: 1.5rem;
         }
 
+        /* Tl;dr bij longreads */
+        .article-tldr {
+            background: var(--surface-tinted);
+            padding: 1.25rem 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .article-tldr-label {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 0.05em;
+            color: var(--forest);
+            margin-bottom: 0.4rem;
+        }
+
+        .article-tldr p:last-child {
+            font-size: 1.05rem;
+            line-height: 1.7;
+            color: var(--steel);
+        }
+
         /* Article Content */
         .article-hero-image {
             max-width: 780px;
@@ -733,6 +756,8 @@
             <div class="article-meta fade-in fade-in-delay-1">
                 <span>Productmanagement</span>
                 <span class="divider"></span>
+                <span>Longread</span>
+                <span class="divider"></span>
                 <span><time datetime="2026-02-17">Februari 2026</time></span>
                 <span class="divider"></span>
                 <span>5 min leestijd</span>
@@ -741,6 +766,10 @@
             <p class="article-intro fade-in fade-in-delay-3">
                 AI kan helpen bij het werk dat bij product management komt kijken, maar niet bij het creatieve deel. Het uiteindelijke eigenaarschap van producten en de beslissingen daarover moet bij mensen liggen.
             </p>
+            <aside class="article-tldr fade-in fade-in-delay-3" aria-label="Samenvatting">
+                <p class="article-tldr-label">tl;dr</p>
+                <p>AI is sterk in structureren, samenvatten en herhaalwerk. Gebruik het voor user stories, notulen en snelle prototypes, dan krijg je met een kleiner team meer gedaan. Vertrouw het nooit blind: het maakt redeneerfouten, klinkt daar zelfverzekerd bij, en vertrouwelijke data kan worden misbruikt. Productvisie, strategie en originele ideeën blijven mensenwerk. De beslissingen ook.</p>
+            </aside>
         </header>
 
                 <div class="article-hero-image">

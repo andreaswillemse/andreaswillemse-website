@@ -479,6 +479,18 @@
             white-space: nowrap;
         }
 
+        .blog-card-labels {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.4rem;
+        }
+
+        .blog-card-footer .blog-card-label--longread {
+            background: none;
+            color: var(--forest);
+            box-shadow: inset 0 0 0 1px var(--forest);
+        }
+
         .blog-card-footer .blog-card-link { white-space: nowrap; }
 
         /* Footer */
@@ -693,7 +705,10 @@
                         <span>13 min read</span>
                     </div>
                     <div class="blog-card-footer">
-                        <span class="blog-card-label">Sovereignty</span>
+                        <span class="blog-card-labels">
+                            <span class="blog-card-label">Sovereignty</span>
+                            <span class="blog-card-label blog-card-label--longread">Longread</span>
+                        </span>
                         <span class="blog-card-link">Read article &rarr;</span>
                     </div>
                 </div>
@@ -711,7 +726,10 @@
                         <span>7 min read</span>
                     </div>
                     <div class="blog-card-footer">
-                        <span class="blog-card-label">Sovereign AI</span>
+                        <span class="blog-card-labels">
+                            <span class="blog-card-label">Sovereign AI</span>
+                            <span class="blog-card-label blog-card-label--longread">Longread</span>
+                        </span>
                         <span class="blog-card-link">Read article &rarr;</span>
                     </div>
                 </div>
@@ -766,7 +784,10 @@
                         <span>6 min read</span>
                     </div>
                     <div class="blog-card-footer">
-                        <span class="blog-card-label">Product management</span>
+                        <span class="blog-card-labels">
+                            <span class="blog-card-label">Product management</span>
+                            <span class="blog-card-label blog-card-label--longread">Longread</span>
+                        </span>
                         <span class="blog-card-link">Read article &rarr;</span>
                     </div>
                 </div>
@@ -785,7 +806,10 @@
                         <span>5 min read</span>
                     </div>
                     <div class="blog-card-footer">
-                        <span class="blog-card-label">Product management</span>
+                        <span class="blog-card-labels">
+                            <span class="blog-card-label">Product management</span>
+                            <span class="blog-card-label blog-card-label--longread">Longread</span>
+                        </span>
                         <span class="blog-card-link">Read article &rarr;</span>
                     </div>
                 </div>
