@@ -2,6 +2,7 @@
  * Vuurwerk op de achtergrond rond de jaarwisseling.
  *
  * Elk jaar te zien van 27 december t/m 2 januari, volgens de klok van de bezoeker.
+ * Bij het openen van een pagina speelt het 5 seconden, daarna stopt het.
  * Buiten die periode doet dit script niets. Bezoekers die in hun systeem hebben
  * ingesteld dat ze minder beweging willen, krijgen geen vuurwerk te zien.
  */
@@ -24,6 +25,12 @@
         dark: ['#7fe0ac', '#ffd36b', '#ff8a75', '#8cc0ff', '#d9a0f0']
     };
     var GOUD = { light: '#b9820f', dark: '#ffcf70' };
+    // In seconden. Na LAATSTE_PIJL komt er niets meer bij, en in de laatste
+    // UITDOVEN seconden vervaagt alles, zodat het niet abrupt ophoudt.
+    var SPEELDUUR = 5;
+    var LAATSTE_PIJL = 3;
+    var UITDOVEN = 1;
+
     var STERKTE = { light: 0.8, dark: 0.9 };
 
     var canvas = document.createElement('canvas');
@@ -43,7 +50,8 @@
     var pijlen = [];
     var vonken = [];
     var gloed = [];
-    var wachttijd = 0.3;
+    var speeltijd = 0;
+    var wachttijd = 0;
     var vorige = 0;
     var frame = 0;
 
@@ -197,27 +205,29 @@
         var dt = Math.min((nu - vorige) / 1000, 0.05);
         vorige = nu;
 
+        speeltijd += dt;
+        if (speeltijd >= SPEELDUUR) {
+            stop();
+            return;
+        }
+
         wachttijd -= dt;
-        if (wachttijd <= 0) {
-            if (inPeriode(new Date())) {
-                schietAf();
-                wachttijd = tussen(0.5, 1.3);
-            } else if (!pijlen.length && !vonken.length) {
-                stop();
-                return;
-            }
+        if (wachttijd <= 0 && speeltijd < LAATSTE_PIJL) {
+            schietAf();
+            wachttijd = tussen(0.3, 0.7);
         }
 
         var t = thema();
+        var sterkte = STERKTE[t] * Math.min(1, (SPEELDUUR - speeltijd) / UITDOVEN);
         ctx.clearRect(0, 0, breedte, hoogte);
-        tekenGloed(dt, STERKTE[t]);
-        tekenPijlen(dt, STERKTE[t], GOUD[t]);
-        tekenVonken(dt, STERKTE[t]);
+        tekenGloed(dt, sterkte);
+        tekenPijlen(dt, sterkte, GOUD[t]);
+        tekenVonken(dt, sterkte);
         frame = requestAnimationFrame(teken);
     }
 
     function start() {
-        if (frame) return;
+        if (frame || speeltijd >= SPEELDUUR) return;
         document.head.appendChild(stijl);
         document.body.appendChild(canvas);
         pasFormaatAan();
