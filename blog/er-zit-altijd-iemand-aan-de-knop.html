@@ -33,6 +33,7 @@
     <meta property="article:tag" content="AI">
     <meta property="article:tag" content="Sovereign AI">
     <meta property="article:tag" content="Product Owner">
+    <meta property="article:tag" content="Longread">
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
@@ -64,7 +65,7 @@
                     "url": "https://andreaswillemse.nl/"
                 },
                 "datePublished": "2026-10-06T00:00:00+02:00",
-                "dateModified": "2026-10-06T00:00:00+02:00",
+                "dateModified": "2026-12-27T00:00:00+01:00",
                 "mainEntityOfPage": {
                     "@type": "WebPage",
                     "@id": "https://andreaswillemse.nl/blog/er-zit-altijd-iemand-aan-de-knop",
@@ -409,6 +410,28 @@
             font-weight: 300;
             border-left: 4px solid var(--forest);
             padding-left: 1.5rem;
+        }
+
+        /* Tl;dr bij longreads */
+        .article-tldr {
+            background: var(--surface-tinted);
+            padding: 1.25rem 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .article-tldr-label {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 0.05em;
+            color: var(--forest);
+            margin-bottom: 0.4rem;
+        }
+
+        .article-tldr p:last-child {
+            font-size: 1.05rem;
+            line-height: 1.7;
+            color: var(--steel);
         }
 
         /* Article Hero Image */
@@ -816,6 +839,8 @@
             <div class="article-meta fade-in fade-in-delay-1">
                 <span>Soevereine AI</span>
                 <span class="divider"></span>
+                <span>Longread</span>
+                <span class="divider"></span>
                 <span><time datetime="2026-10-06">Oktober 2026</time></span>
                 <span class="divider"></span>
                 <span>7 min leestijd</span>
@@ -824,6 +849,10 @@
             <p class="article-intro fade-in fade-in-delay-3">
                 Sinds een paar maanden ben ik bij mijn huidige opdrachtgever Product Owner van een team dat een <mark class="hl">soeverein AI-platform</mark> bouwt. Op zo'n platform kunnen organisaties hun eigen, veilige AI-toepassingen bouwen. Ik werk er samen met slimme AI-engineers. Van hen leerde ik meer over AI dan in de jaren ervoor. Dit zijn mijn belangrijkste lessen.
             </p>
+            <aside class="article-tldr fade-in fade-in-delay-3" aria-label="Samenvatting">
+                <p class="article-tldr-label">tl;dr</p>
+                <p>Een taalmodel is techniek: het voorspelt welk stukje tekst er waarschijnlijk volgt. Wie AI als mens ziet, verliest de mensen uit het oog die de data, de instructies en de grenzen kozen. Zij blijven verantwoordelijk als het misgaat. Bij soevereiniteit telt meer mee dan de plek van de servers: ook het recht, het beheer, het model, de software en de hardware. Volledig soeverein ben je bijna nooit. Weet dus van wie je afhankelijk bent en kies daar bewust voor.</p>
+            </aside>
         </header>
 
         <!-- Article Image -->

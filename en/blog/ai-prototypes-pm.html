@@ -31,6 +31,7 @@
     <meta property="article:tag" content="AI">
     <meta property="article:tag" content="Prototypes">
     <meta property="article:tag" content="Product Management">
+    <meta property="article:tag" content="Longread">
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://andreaswillemse.nl/en/blog/ai-prototypes-pm">
@@ -60,7 +61,7 @@
                     "url": "https://andreaswillemse.nl/"
                 },
                 "datePublished": "2026-03-18T00:00:00+01:00",
-                "dateModified": "2026-03-18T00:00:00+01:00",
+                "dateModified": "2026-12-27T00:00:00+01:00",
                 "mainEntityOfPage": {
                     "@type": "WebPage",
                     "@id": "https://andreaswillemse.nl/en/blog/ai-prototypes-pm",
@@ -377,6 +378,28 @@
             border-left: 4px solid var(--forest);
             padding-left: 1.5rem;
         }
+
+        /* Tl;dr bij longreads */
+        .article-tldr {
+            background: var(--surface-tinted);
+            padding: 1.25rem 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .article-tldr-label {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 0.05em;
+            color: var(--forest);
+            margin-bottom: 0.4rem;
+        }
+
+        .article-tldr p:last-child {
+            font-size: 1.05rem;
+            line-height: 1.7;
+            color: var(--steel);
+        }
         .article-hero-image {
             max-width: 780px;
             margin: 0 auto 2rem;
@@ -688,6 +711,8 @@
             <div class="article-meta fade-in fade-in-delay-1">
                 <span>Product management</span>
                 <span class="divider"></span>
+                <span>Longread</span>
+                <span class="divider"></span>
                 <span><time datetime="2026-03-18">March 2026</time></span>
                 <span class="divider"></span>
                 <span>6 min read</span>
@@ -696,6 +721,10 @@
             <p class="article-intro fade-in fade-in-delay-3">
                 As a product manager, you no longer need to be a developer to build working software. That is a real shift. But the lower the barrier to creating something, the greater the chance of things going wrong in ways you do not see coming.
             </p>
+            <aside class="article-tldr fade-in fade-in-delay-3" aria-label="Summary">
+                <p class="article-tldr-label">tl;dr</p>
+                <p>With AI, you can build a working prototype in an afternoon as a PM. It lets you test ideas faster and give your team better input. Production asks for more: in healthcare, government and finance you have to demonstrate that it is secure and explain how it works. Also watch where your data ends up and who maintains the code. However quickly you build something, you remain responsible for it.</p>
+            </aside>
         </header>
         <!-- Article Image -->
         <div class="article-hero-image">

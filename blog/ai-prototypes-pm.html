@@ -31,6 +31,7 @@
     <meta property="article:tag" content="AI">
     <meta property="article:tag" content="Prototypes">
     <meta property="article:tag" content="Product Management">
+    <meta property="article:tag" content="Longread">
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://andreaswillemse.nl/blog/ai-prototypes-pm">
@@ -60,7 +61,7 @@
                     "url": "https://andreaswillemse.nl/"
                 },
                 "datePublished": "2026-03-18T00:00:00+01:00",
-                "dateModified": "2026-03-18T00:00:00+01:00",
+                "dateModified": "2026-12-27T00:00:00+01:00",
                 "mainEntityOfPage": {
                     "@type": "WebPage",
                     "@id": "https://andreaswillemse.nl/blog/ai-prototypes-pm",
@@ -377,6 +378,28 @@
             border-left: 4px solid var(--forest);
             padding-left: 1.5rem;
         }
+
+        /* Tl;dr bij longreads */
+        .article-tldr {
+            background: var(--surface-tinted);
+            padding: 1.25rem 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .article-tldr-label {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 0.05em;
+            color: var(--forest);
+            margin-bottom: 0.4rem;
+        }
+
+        .article-tldr p:last-child {
+            font-size: 1.05rem;
+            line-height: 1.7;
+            color: var(--steel);
+        }
         /* Article Content */
         .article-hero-image {
             max-width: 780px;
@@ -688,6 +711,8 @@
             <div class="article-meta fade-in fade-in-delay-1">
                 <span>Productmanagement</span>
                 <span class="divider"></span>
+                <span>Longread</span>
+                <span class="divider"></span>
                 <span><time datetime="2026-03-18">Maart 2026</time></span>
                 <span class="divider"></span>
                 <span>6 min leestijd</span>
@@ -696,6 +721,10 @@
             <p class="article-intro fade-in fade-in-delay-3">
                 Als product manager hoef je tegenwoordig geen developer meer te zijn om werkende software te bouwen. Dat is een echte verschuiving. Maar hoe lager de drempel om iets te maken, hoe groter de kans dat er dingen misgaan die je niet ziet aankomen.
             </p>
+            <aside class="article-tldr fade-in fade-in-delay-3" aria-label="Samenvatting">
+                <p class="article-tldr-label">tl;dr</p>
+                <p>Met AI bouw je als PM in een middag een werkend prototype. Daarmee toets je ideeën sneller en geef je je team betere input. Voor productie is meer nodig: in de zorg, bij de overheid en in de financiële sector moet je kunnen aantonen dat het veilig is en uitleggen hoe het werkt. Let ook op waar je data terechtkomt en wie de code onderhoudt. Hoe snel je iets ook bouwt, je blijft er zelf verantwoordelijk voor.</p>
+            </aside>
         </header>
         <!-- Article Image -->
         <div class="article-hero-image">

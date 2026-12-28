@@ -58,6 +58,14 @@ Een nieuwe persoonlijke post:
 
 Feeds, sitemap en llms.txt pakken de post vanzelf op zodra hij een `article:published_time` meta-tag heeft.
 
+## Longreads
+
+Een post met een leestijd van meer dan 4 minuten krijgt, in beide talen:
+
+- een extra label 'Longread' in `.article-meta` en een `article:tag` met `Longread`;
+- een tl;dr (`<aside class="article-tldr">`) direct onder de inleiding, met de bijbehorende CSS uit een bestaande longread;
+- het label `blog-card-label--longread` op de kaart in het blogoverzicht en op de homepage.
+
 ## RSS
 
 Er is één feed per taal, met alle blogposts en persoonlijke posts: `blog/feed.xml` (Nederlands) en `en/blog/feed.xml` (Engels). De oude feeds van de persoonlijke sectie verwijzen daarnaar door. De feeds worden bij elke Netlify-deploy automatisch gegenereerd (`netlify.toml` draait `tools/build-feeds.py`). Een nieuwe post wordt opgepikt zodra de pagina een `article:published_time` meta-tag heeft. Lokaal bijwerken: `python3 tools/build-feeds.py`.

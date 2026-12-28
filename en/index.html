@@ -801,6 +801,18 @@
             white-space: nowrap;
         }
 
+        .blog-card-labels {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.4rem;
+        }
+
+        .blog-card-footer .blog-card-label--longread {
+            background: none;
+            color: var(--forest);
+            box-shadow: inset 0 0 0 1px var(--forest);
+        }
+
         .blog-card { display: flex; flex-direction: column; }
         .blog-card-main { display: flow-root; flex: 1; }
         .blog-card .blog-card-meta { clear: both; margin: 1.25rem 0 0; }
@@ -1224,7 +1236,10 @@
                         </div>
                     </div>
                     <div class="blog-card-footer">
-                        <span class="blog-card-label">Sovereignty</span>
+                        <span class="blog-card-labels">
+                            <span class="blog-card-label">Sovereignty</span>
+                            <span class="blog-card-label blog-card-label--longread">Longread</span>
+                        </span>
                         <span class="blog-card-link">Read article &rarr;</span>
                     </div>
                 </a>
@@ -1241,7 +1256,10 @@
                         </div>
                     </div>
                     <div class="blog-card-footer">
-                        <span class="blog-card-label">Sovereign AI</span>
+                        <span class="blog-card-labels">
+                            <span class="blog-card-label">Sovereign AI</span>
+                            <span class="blog-card-label blog-card-label--longread">Longread</span>
+                        </span>
                         <span class="blog-card-link">Read article &rarr;</span>
                     </div>
                 </a>
