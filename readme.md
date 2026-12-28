@@ -83,7 +83,7 @@ Er is één feed per taal, met alle blogposts en persoonlijke posts: `blog/feed.
 
 ## Vuurwerk rond de jaarwisseling
 
-`vuurwerk.js` toont elk jaar van 27 december t/m 2 januari geanimeerd vuurwerk op de achtergrond, op alle pagina's behalve het cv. De datum komt van de klok van de bezoeker, dus er hoeft niets aan of uit gezet te worden. Bezoekers die minder beweging hebben ingesteld, zien geen vuurwerk. Een nieuwe pagina doet mee met deze regel vlak voor `</body>`:
+`vuurwerk.js` toont elk jaar van 27 december t/m 2 januari geanimeerd vuurwerk op de achtergrond, op alle pagina's behalve het cv. Het speelt 5 seconden bij het openen van een pagina en stopt dan. De datum komt van de klok van de bezoeker, dus er hoeft niets aan of uit gezet te worden. Bezoekers die minder beweging hebben ingesteld, zien geen vuurwerk. Een nieuwe pagina doet mee met deze regel vlak voor `</body>`:
 
 ```html
 <script src="/vuurwerk.js" defer></script>
